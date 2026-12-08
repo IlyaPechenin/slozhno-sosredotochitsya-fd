@@ -4,8 +4,24 @@
   --hd-title-color: #db00ff;
   --accent-color: #ff0070;
   --text-color: #f1b2ce;
+  --decoration-color: #ff0070;
+  --hover-color: #ff007040;
   --font-family: "IBM Plex Mono", sans-serif;
   --font-size: 18px;
   --title-decor-color: #000028;
-  --weight-bold: 700;
+  --gap-page: 40px;
+  --gap-section: 50px;
+  --gap-card: 20px;
+  --gap-content-card: 10px;
+  --gap-content-img: 10px;
+  --page-padding: 10px;
+}
+
+@media (width >= 768px) {
+  :root {
+    --page-padding: 20px;
+    --gap-page: 60px;
+    --gap-section: 80px;
+    --gap-content-img: 20px;
+  }
 }
