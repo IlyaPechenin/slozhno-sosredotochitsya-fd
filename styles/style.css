@@ -10,6 +10,7 @@
   line-height: 130%;
   display: grid;
   gap: var(--gap-page);
+  color: var(--text-color);
 }
 
 .header {
@@ -68,22 +69,19 @@
 .header__theme-menu {
   justify-self: end;
   align-self: center;
-  font-family: inherit;
-  font-size: inherit;
   color: var(--decoration-color);
 }
 
 .header__theme-menu-list {
   display: flex;
   flex-direction: column;
-  gap: 10px;
+  gap: 9px;
 }
 
 .header__theme-menu-button {
   background-color: transparent;
   border: none;
-  line-height: 100%;
-  padding: 4px 13px;
+  padding: 1.5px 13px;
 }
 
 .header__theme-menu-button_active {
@@ -104,7 +102,7 @@
   border-bottom: 1px solid var(--decoration-color);
 }
 
-.title {
+.main-title {
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   color: var(--hd-title-color);
   line-height: 83%;
@@ -120,7 +118,6 @@
 .header-text {
   align-self: center;
   justify-self: end;
-  font-weight: 700;
 }
 
 .header-text span {
@@ -128,8 +125,9 @@
 }
 
 .title-decor {
-  color: var(--title-decor-color);
+  color: var(--title-card-color);
   background-color: var(--accent-color);
+  font-weight: 700;
 }
 
 .main-content {
@@ -138,28 +136,17 @@
   padding: 0 var(--page-padding);
 }
 
-.content-title {
-  font-size: inherit;
-  font-weight: 700;
+.cards-title {
   color: var(--decoration-color);
 }
 
-.content-text {
-  font-weight: 700;
-  font-size: inherit;
-}
-
-.card-title {
+.title {
   font-size: inherit;
   font-weight: 700;
 }
 
-.card-title-light {
+.sub-title {
   font-weight: inherit;
-}
-
-.card-text {
-  color: var(--text-color);
 }
 
 .card-link {
@@ -182,7 +169,7 @@
 
 .content-section {
   display: grid;
-  gap: 20px;
+  gap: var(--gap-card);
 }
 
 .content-cards {
@@ -197,7 +184,7 @@
 
 .content-image {
   display: grid;
-  gap: var(--gap-card);
+  gap: var(--gap-content-img);
 }
 
 .gallery {
@@ -231,7 +218,7 @@
     margin-left: -20px;
   }
 
-  .title {
+  .main-title {
     font-size: clamp(7.5rem, 0.5625rem + 14.4531vw, 9.8125rem);
   }
 
@@ -258,7 +245,7 @@
     grid-template-columns: minmax(236px, 1fr) 1fr 1fr;
   }
 
-  .content-title {
+  .cards-title {
     grid-column: 1;
   }
 
@@ -304,7 +291,7 @@
   }
 
   .content-concentration .content-cards {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     align-items: start;
   }
 }
