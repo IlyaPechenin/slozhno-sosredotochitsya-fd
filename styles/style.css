@@ -137,8 +137,22 @@
   padding: 0 var(--page-padding);
 }
 
+.content-section,
+.card-list,
+.section-advice-card
+{
+  display: grid;
+  gap: var(--gap-card);
+  align-items: start;
+}
+
 .content-section__title {
   color: var(--decoration-color);
+}
+
+.card-list-item {
+  display: grid;
+  gap: var(--gap-content-card);
 }
 
 .title {
@@ -146,9 +160,6 @@
   font-weight: 700;
 }
 
-.sub-title {
-  font-weight: inherit;
-}
 
 .card-link {
   text-decoration: none;
@@ -169,30 +180,14 @@
   outline: 1px solid currentColor;
 }
 
-.content-section {
-  display: grid;
-  gap: var(--gap-card);
-  align-items: start;
-}
-
-.section-advice-card {
-  display: grid;
-  gap: var(--gap-card);
+.sub-title {
+  font-weight: inherit;
 }
 
 .content-section + .section-image {
   gap: var(--gap-content-img);
 }
 
-.card-list {
-  display: grid;
-  gap: var(--gap-card);
-}
-
-.card-list-item {
-  display: grid;
-  gap: var(--gap-content-card);
-}
 
 .gallery {
   display: grid;
@@ -303,6 +298,5 @@
 
   .section-causes .card-list {
     grid-template-columns: repeat(3, 1fr);
-    align-items: start;
   }
 }
