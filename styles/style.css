@@ -139,8 +139,7 @@
 
 .content-section,
 .card-list,
-.section-advice-card
-{
+.section-advice-card {
   display: grid;
   gap: var(--gap-card);
   align-items: start;
@@ -159,7 +158,6 @@
   font-size: inherit;
   font-weight: 700;
 }
-
 
 .card-link {
   text-decoration: none;
@@ -187,7 +185,6 @@
 .content-section + .section-image {
   gap: var(--gap-content-img);
 }
-
 
 .gallery {
   display: grid;
