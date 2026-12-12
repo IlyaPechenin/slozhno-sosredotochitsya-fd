@@ -12,6 +12,7 @@
   --text-color: #353430;
   --decoration-color: #353430;
   --hover-color: #35343040;
+  --title-card-color: #353430;
 }
 
 .theme-light .lable {
@@ -27,5 +28,10 @@
     --text-color: #353430;
     --decoration-color: #353430;
     --hover-color: #35343040;
+    --title-card-color: #353430;
+  }
+
+  .lable {
+    display: none;
   }
 }
